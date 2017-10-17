@@ -14,7 +14,7 @@ Studentisches Forschungsprojekt über ergänzende und übergreifende Anwendungen
     - Demonstratoren mit den Geräten und Technologien des Labs
 
 
-[Initiale Projekt-Slides]()
+[Initiale Projekt-Slides](https://github.com/cdeck3r/SmartLab/raw/master/Projekt_SmartLab_CDDH.pdf)
 
 ## Digitales Projekt
 
