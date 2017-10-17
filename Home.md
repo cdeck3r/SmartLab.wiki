@@ -22,7 +22,7 @@ Das Projekt wird in einer kollaborativen Zusammenarbeit eines verteilten Teams v
 
 * [github](https://github.com/cdeck3r/SmartLab): Development repo, Wiki für Informationssammlung
 * [Trello](https://trello.com/b/SWT0dH1X): Arbeitsorganisation
-* [Slack](https://.slack.com): Online Kollaboration
+* [Slack](https://scm-smartlab.slack.com): Online Kollaboration
 * [Appear.in](http://appear.in/): Online Meetings mit Audio, Video und Screensharing
 
 Teilnehmer
